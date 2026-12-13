@@ -1,0 +1,4 @@
+# Copy to .dev.vars for local wrangler dev (never commit .dev.vars)
+JWT_SECRET="dev-stamphy-jwt-secret-change-in-production-32chars"
+ALLOWED_ORIGIN="http://localhost:5173"
+ENABLE_DEMO_MODE="true"
