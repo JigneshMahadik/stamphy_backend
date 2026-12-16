@@ -3,16 +3,20 @@
   "name": "stamphy-api",
   "main": "src/index.ts",
   "compatibility_date": "2025-02-14",
-  "compatibility_flags": ["nodejs_compat"],
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
   "vars": {
-    "ALLOWED_ORIGIN": "http://localhost:5173",
+    // "ALLOWED_ORIGIN": "http://localhost:5173",
+    "ALLOWED_ORIGIN": "https://your-app.vercel.app",
     "ENABLE_DEMO_MODE": "false"
   },
   "d1_databases": [
     {
       "binding": "DB",
       "database_name": "stamphy-db",
-      "database_id": "00000000-0000-0000-0000-000000000000",
+      // "database_id": "00000000-0000-0000-0000-000000000000",
+      "database_id": "e71e4c10-2787-41a0-9086-8b22c23de353",
       "migrations_dir": "drizzle/migrations"
     }
   ]
